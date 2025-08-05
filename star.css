@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    padding-top: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+   
+    
+    
+
+}
+
+.caixa-mae {
+   width: 100%;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+ 
+}
+
+.caixa-principal {
+    width: 400px;
+   
+
+}
+
+
+
+.star-logo {
+    width: 80px;
+
+}
+
+.caixa-copo {
+    width: 500px;
+    display: flex;
+    justify-content: flex-end;
+margin-top: 250px;
+}
+
+
+
+h2 {
+    font-weight: 700;
+    font-size: 60px;
+}
+
+span {
+    color: rgb(10, 70, 10);
+    font-weight: 900;
+    font-size: 70px;
+}
+
+p {
+    font-size: 20px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 20px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    background-color: rgb(10, 70, 10);
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+
+
+}
+
+.caixa-imagem {
+
+    display: flex;
+    justify-content: flex-end;
+    margin-left: 500px;
+    margin-top: 150px;
+    z-index: 2;
+
+}
+
+.copo-star {
+    width: 340px;
+    margin-top: 100px;
+   
+    
+
+
+}
+
+.caixa-menu {
+ margin-bottom: 40px;  
+    display: flex;
+    justify-content: center;
+    z-index: 1;
+    height: 60px;
+    align-items: center;
+    }
+
+.botao-1:hover {
+    transform: translateY(-20px);
+
+}
+
+.botao-1 {
+    width: 80px;
+    transition: 1s;
+    cursor: pointer;
+    margin: 10px;
+    margin-bottom: 40px;
+
+}
+
+.logo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    clip-path:circle(600px at right 700px);
+    background-color: rgb(10, 70, 10);
+    z-index: -1;
+   
+
+}
